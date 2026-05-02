@@ -1,29 +1,29 @@
-<div align="center" style="background:black; padding:40px; border-radius:15px;">
 
-<h1 style="color:white;">✨ Para ti ✨</h1>
+<div align="center">
 
-<marquee behavior="alternate" scrollamount="5" style="color:#ff4da6; font-size:20px;">
-💖 Me gustas 💖
-</marquee>
+<h1>🌌✨ Para ti ✨🌌</h1>
 
-<marquee behavior="alternate" direction="right" scrollamount="6" style="color:#66ccff; font-size:20px;">
-💫 Me encantas 💫
-</marquee>
+<img src="https://media.giphy.com/media/xTiTnxpQ3ghPiB2Hp6/giphy.gif" width="350">
 
-<marquee behavior="alternate" scrollamount="4" style="color:#ffff66; font-size:20px;">
-❤️ Te quiero ❤️
-</marquee>
+<br><br>
 
-<marquee behavior="alternate" direction="right" scrollamount="7" style="color:#cc99ff; font-size:20px;">
-🌌 Eres especial 🌌
-</marquee>
+<h2>
+💖 Me gustas 💖<br><br>
+🌠 Me encantas 🌠<br><br>
+❤️ Te quiero ❤️<br><br>
+✨ Eres especial ✨<br><br>
+💫 No dejo de pensarte 💫
+</h2>
 
-<marquee behavior="alternate" scrollamount="5" style="color:#ff9966; font-size:20px;">
-✨ No dejo de pensarte ✨
-</marquee>
+<br>
 
-<p style="color:white; margin-top:30px;">
-Si llegaste hasta aquí... no es casualidad 💌
+<p>
+Si llegaste hasta aquí…<br>
+no es casualidad 💌
 </p>
+
+<br>
+
+<h3>— Gary</h3>
 
 </div>
